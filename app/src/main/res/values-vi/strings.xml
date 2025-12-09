@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quản lý nhân viên</string>
+
+    <!-- Login -->
+    <string name="title_login">Đăng nhập</string>
+    <string name="hint_username">Tên đăng nhập</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="btn_login">ĐĂNG NHẬP</string>
+    <string name="msg_login_failed">Sai tên đăng nhập hoặc mật khẩu</string>
+
+    <!-- Menu -->
+    <string name="menu_elements">Phòng ban</string>
+    <string name="menu_characters">Nhân viên</string>
+    <string name="menu_about">Giới thiệu</string>
+    <string name="menu_logout">Đăng xuất</string>
+
+    <!-- Screens -->
+    <string name="title_quan_ly_nhan_vien">QUẢN LÝ NHÂN VIÊN</string>
+    <string name="title_thong_tin_ca_nhan">THÔNG TIN CÁ NHÂN</string>
+    <string name="btn_save">LƯU</string>
+    <string name="btn_clear">Xóa</string>
+    <string name="msg_fill_all">Hãy nhập đầy đủ thông tin</string>
+    <string name="msg_saved">Lưu thành công</string>
+    <string name="msg_updated">Cập nhật thành công</string>
+</resources>

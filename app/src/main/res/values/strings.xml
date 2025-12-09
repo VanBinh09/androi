@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">kimvanbinh_DH52200391</string>
+
+
+    <!-- Login -->
+    <string name="title_login">Login</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">LOGIN</string>
+    <string name="msg_login_failed">Invalid username or password</string>
+
+    <!-- Menu -->
+    <string name="menu_elements">Departments</string>
+    <string name="menu_characters">Employees</string>
+    <string name="menu_about">About</string>
+    <string name="menu_logout">Logout</string>
+
+    <!-- Screens -->
+    <string name="title_quan_ly_nhan_vien">Employee Management</string>
+    <string name="title_thong_tin_ca_nhan">Profile</string>
+    <string name="btn_save">SAVE</string>
+    <string name="btn_clear">CLEAR</string>
+    <string name="msg_fill_all">Please fill in all fields</string>
+    <string name="msg_saved">Saved successfully</string>
+    <string name="msg_updated">Updated successfully</string>
+</resources>
